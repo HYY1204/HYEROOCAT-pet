@@ -1,8 +1,10 @@
-# 校验下载的安装包 / 更新包
+# 校验下载的更新包
 
 面向普通用户。全程只用 Windows 自带的 PowerShell，不需要安装任何软件。
 
-**为什么要校验**：安装包没有代码签名，Windows 会显示"未知发布者"；而自动更新链路上会经过第三方加速中转。校验 SHA-256 能确认你拿到的文件和作者发布的一模一样，没有被替换。
+**先说清楚能校验什么**：本仓库目前只公布**自动更新包**（`HYEROOCAT-update-<构建号>.zip`）的 SHA-256，它就写在 `latest-lite.json` 里。`Setup.exe` 和 lite 完整包没有公布哈希，无法离线核对，只能确认是从官方 Release 页下载的。
+
+**为什么要校验**：安装包没有代码签名，Windows 会显示"未知发布者"；自动更新链路上还要经过第三方加速中转。核哈希能确认你拿到的文件和作者发布的一模一样，没有被替换。
 
 ---
 
@@ -19,7 +21,7 @@
 
 ```powershell
 cd D:\Downloads
-Get-FileHash -Algorithm SHA256 .\HYEROOCAT-Setup-2026.12.13.10.exe
+Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121310.zip
 ```
 
 输出类似：
@@ -27,12 +29,10 @@ Get-FileHash -Algorithm SHA256 .\HYEROOCAT-Setup-2026.12.13.10.exe
 ```
 Algorithm       Hash                                                                   Path
 ---------       ----                                                                   ----
-SHA256          1EA40D8A0E5C...（共 64 位）                                            D:\Downloads\HYEROOCAT-Setup-...
+SHA256          6A6E6615796E...（共 64 位）                                            D:\Downloads\HYEROOCAT-update-...
 ```
 
 把 `Hash` 列那 64 个字符复制下来。
-
-> 更新包同理，把文件名换成 `HYEROOCAT-update-<构建号>.zip` 即可。
 
 ## 3. 获取官方 SHA-256
 
@@ -56,7 +56,7 @@ $m.sha256
 
 `$m.sha256` 对应的就是 `HYEROOCAT-update-<构建号>.zip` 的哈希（构建号见 `$m.build`）。
 
-**注意**：`latest-lite.json` 只登记更新包。`Setup.exe` 和 `-lite-` 完整包的哈希写在对应 Release 的说明正文里，没有的话以 Release 页面附件下方的 SHA-256 标注为准。
+**注意**：`latest-lite.json` 只登记更新包。`Setup.exe` 和 lite 完整包目前没有公布哈希，所以这两样没法像更新包那样离线核对；能做的只有确认下载来源是本仓库的 Release 页，以及安装后确认客户端版本号与 Release 一致。
 
 ## 4. 逐字符比对
 
