@@ -3,7 +3,7 @@
 HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码不在本仓库内；这里只存放安装包、自动更新包和客户端更新清单。
 
 - 下载 / 安装：[Releases](https://github.com/HYY1204/HYEROOCAT-pet/releases)
-- 下载包校验方法：[VERIFY.md](VERIFY.md)
+- 更新包校验方法：[VERIFY.md](VERIFY.md)
 
 ---
 
@@ -55,7 +55,7 @@ HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码
 
 **不用 Setup 的装法**
 
-每个 Release 同时提供 `HYEROOCAT-pet-lite-<版本号>.zip`：解压到任意文件夹，双击里面的 `2-install（双击安装）.cmd`，按提示走。装完的位置和 Setup 一样是 `C:\Users\<用户名>\.dsh`。
+每个 Release 同时提供 `HYEROOCAT-pet-lite-<版本号>.zip`：解压到任意文件夹，双击里面的 `2-install（双击安装）.cmd`，按提示走。数据目录仍然在 `C:\Users\<用户名>\.dsh`。
 
 **卸载**
 
@@ -82,7 +82,7 @@ Windows「设置 → 应用 → 已安装的应用」里找到 HYEROOCAT → 卸
 }
 ```
 
-客户端在打开右键菜单时读取该文件，流程如下：
+客户端会在打开右键菜单时读取该文件，后台也会自动检查（启动 8 秒后一次，之后每 10 分钟一次）。流程如下：
 
 1. **取清单**：先请求 `ghproxy.net` 中转的 `raw.githubusercontent.com` 地址，失败再回退到 `api.github.com`；每次请求附带时间戳参数，避开 CDN 缓存。
 2. **验签**：用内置 Ed25519 公钥校验 `build / version / sha256 / size / url / notes` 组成的规范化字符串，签名不符直接放弃本次更新。
@@ -91,7 +91,7 @@ Windows「设置 → 应用 → 已安装的应用」里找到 HYEROOCAT → 卸
 5. **校验**：下载完成后比对 `size` 与 `sha256`，不一致则丢弃。
 6. **应用**：退出主进程后由更新脚本替换程序文件，用户数据目录（`%USERPROFILE%\.dsh`）不受影响。
 
-因此，修改本仓库的 `latest-lite.json` 等于向所有已安装用户下发新版本——这也是本仓库需要严格保护的原因。
+因此，修改本仓库的 `latest-lite.json` 等于向所有已安装用户下发新版本。想自己核对下载包，见 [VERIFY.md](VERIFY.md)。
 
 ## 5. 隐私说明
 
@@ -111,28 +111,18 @@ Windows「设置 → 应用 → 已安装的应用」里找到 HYEROOCAT → 卸
 - 软件**没有**账号系统，不上报使用统计，不含崩溃上报。除上表列出的地址外，程序里没有其他固定的外部上报地址。
 - 剪贴板记录、天气城市、面板设置等均保存在本机用户目录（`%USERPROFILE%\.dsh`）。卸载会连同这些数据一起删除，**无法恢复**。
 
-## 6. 校验下载包
-
-下载后请核对 SHA-256，命令与步骤见 **[VERIFY.md](VERIFY.md)**。
-
-目前 `latest-lite.json` 里公布的是**自动更新包**（`HYEROOCAT-update-<构建号>.zip`）的哈希；Setup 和 lite 完整包没有单独公布哈希，校验安装包时请以文件名、大小和下载来源为准，并只从本仓库 Release 页下载。
-
-## 7. 渠道
-
-只有一个渠道，客户端固定读根目录的 `latest-lite.json`，用户不需要选，也没有别的版本。
-
-## 8. 反馈
+## 6. 反馈
 
 - **功能建议 / 使用问题**：请使用 [Issues](https://github.com/HYY1204/HYEROOCAT-pet/issues)，写清楚系统版本（`winver` 可查）、客户端版本（右键 → 关于/更新面板，或 `%USERPROFILE%\.dsh\dsh-pet\version.json`）、复现步骤和相关日志（`%USERPROFILE%\.dsh\dsh-pet\` 下的 `launcher.log`、`update.log`）。
 - **安全问题**（更新链路、包完整性、数据外传等）：请**不要**开公开 Issue，直接在 GitHub 上联系作者 [@HYY1204](https://github.com/HYY1204) 私下说明。
 - 本仓库不接收代码 PR（源码不在此处）；文档纠错可以直接提 Issue。
 
-## 9. 许可
+## 7. 许可
 
 本软件为闭源软件，**保留所有权利（All rights reserved）**。
 
 - 源码不公开，不随 Release 分发，禁止反编译、逆向、二次修改后分发。
-- Release 中的安装包与更新包可自由下载、安装、在个人设备上使用，也可原样转载（请保留原链接与本仓库地址，并附上 SHA-256）。
+- Release 中的安装包与更新包可自由下载、安装、在个人设备上使用，也可原样转载（请保留原链接与本仓库地址）。
 - 禁止将安装包改名、重新打包或捆绑其他内容后分发；禁止用于商业分发。
 - 角色素材是 HYEROOCAT（이혜리 / 李惠利官方 IP）的 AI 重绘衍生版，仅供个人桌面使用，请勿商用。
 - 以上条款如有调整，以本文件最新版本为准。
