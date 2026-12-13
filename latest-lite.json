@@ -1,0 +1,21 @@
+{
+  "channel": "lite",
+  "version": "2026.12.13.10",
+  "build": 2026121310,
+  "pubDate": "2026-12-13T19:42:35.342Z",
+  "size": 99325868,
+  "sha256": "6a6e6615796e207a6d5b83df3b8bc9516f2c9b784caa687fd801de2a7714ccc4",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.13.10/HYEROOCAT-update-2026121310.zip",
+  "mirrors": [
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.13.10/HYEROOCAT-update-2026121310.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.13.10/HYEROOCAT-update-2026121310.zip"
+  ],
+  "notes": [
+    "右键菜单开关：弹性开关样式与滑动动画；点开关不关菜单，菜单开着时右键猫关闭",
+    "剪贴板删除支持 5 秒撤销：整行滑出、底部倒计时胶囊、悬停暂停、可弹回",
+    "应援棒与天气/硬件监控同层级；右键菜单不再被应援棒遮挡",
+    "检查更新：打开菜单即检查，红点即时出现，查到自动后台预下载",
+    "菜单关闭后可立即再次打开"
+  ],
+  "sig": "bHNL2D6gW1Yh4ecJXv/IhqIrGiA+tPvFBoPjrJAjIArvDYd2AJowazmdyWR5NEtJL5Z1h0vZJ1KsblotCTINCw=="
+}
