@@ -1,6 +1,6 @@
 # HYEROOCAT-pet
 
-HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码不在本仓库内；这里只存放安装包、自动更新包和客户端更新清单。
+HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码不在本仓库内；这里放安装包、自动更新包、更新清单和说明文档。
 
 - 下载 / 安装：[Releases](https://github.com/HYY1204/HYEROOCAT-pet/releases)
 - 更新包校验方法：[VERIFY.md](VERIFY.md)
@@ -59,7 +59,7 @@ Release 里还附带 `HYEROOCAT-pet-lite-<版本号>.zip`：解压到任意文�
 
 **卸载**
 
-Windows「设置 → 应用 → 已安装的应用」里找到 HYEROOCAT → 卸载。
+Windows「设置 → 应用 → 已安装的应用」（Win10 叫「应用和功能」）里找到 HYEROOCAT → 卸载。
 
 卸载会连同 `C:\Users\<用户名>\.dsh` 一起删掉，配置、聊天记忆、素材、日志和 API Key 都会没，**无法恢复**。开过「CPU 温度」的话会弹一次 UAC，点「是」才能删掉对应的计划任务。安装目录里你自己放的文件不会被删。
 
