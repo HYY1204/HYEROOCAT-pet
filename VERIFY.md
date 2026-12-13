@@ -1,17 +1,16 @@
-# 校验下载的安装包 / 更新包
+# 校验下载的文件
 
 面向普通用户。全程只用 Windows 自带的 PowerShell，不需要安装任何软件。
 
-**为什么要校验**：安装包没有代码签名，Windows 会显示"未知发布者"；而自动更新链路上会经过第三方加速中转。校验 SHA-256 能确认你拿到的文件和作者发布的一模一样，没有被替换。
+**能校验哪些**：三种文件都查得到官方 SHA-256——更新包写在根目录的 `latest-lite.json` 里；`Setup.exe` 和 lite 完整包的哈希由 GitHub 记在 Release 资产的元数据里（第 3 节有取法）。
+
+**为什么要校验**：安装包没有代码签名，Windows 会显示"未知发布者"；自动更新链路上还要经过第三方加速中转。核哈希能确认你拿到的文件和作者发布的一模一样，没有被替换。
 
 ---
 
 ## 1. 准备工作
 
-把下载到的文件放在同一个文件夹里（本文以 `D:\Downloads` 为例），记下文件名，例如：
-
-- `HYEROOCAT-Setup-2026.12.13.10.exe`
-- `HYEROOCAT-update-2026121310.zip`
+把下载到的文件放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-Setup-2026.12.13.10.exe` 或 `HYEROOCAT-update-2026121310.zip`。
 
 ## 2. 算出文件的 SHA-256
 
@@ -19,7 +18,7 @@
 
 ```powershell
 cd D:\Downloads
-Get-FileHash -Algorithm SHA256 .\HYEROOCAT-Setup-2026.12.13.10.exe
+Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121310.zip
 ```
 
 输出类似：
@@ -27,16 +26,16 @@ Get-FileHash -Algorithm SHA256 .\HYEROOCAT-Setup-2026.12.13.10.exe
 ```
 Algorithm       Hash                                                                   Path
 ---------       ----                                                                   ----
-SHA256          1EA40D8A0E5C...（共 64 位）                                            D:\Downloads\HYEROOCAT-Setup-...
+SHA256          6A6E6615796E...（共 64 位）                                            D:\Downloads\HYEROOCAT-update-...
 ```
 
 把 `Hash` 列那 64 个字符复制下来。
 
-> 更新包同理，把文件名换成 `HYEROOCAT-update-<构建号>.zip` 即可。
+> 校验 `Setup.exe` 就把命令里的文件名换成 `HYEROOCAT-Setup-<版本号>.exe`，其它步骤一样。
 
 ## 3. 获取官方 SHA-256
 
-官方哈希只有一个来源：本仓库根目录的 `latest-lite.json`。国内直连 `raw.githubusercontent.com` 常常不通，用下面的方式取（走 GitHub API，一般可直连）：
+**更新包**：哈希在根目录的 `latest-lite.json`。国内直连 `raw.githubusercontent.com` 常常不通，用下面的方式取（走 GitHub API，一般可直连）：
 
 ```powershell
 $r = Invoke-RestMethod -Uri 'https://api.github.com/repos/HYY1204/HYEROOCAT-pet/contents/latest-lite.json' -Headers @{ 'User-Agent' = 'hyeroocat-verify' }
@@ -56,7 +55,18 @@ $m.sha256
 
 `$m.sha256` 对应的就是 `HYEROOCAT-update-<构建号>.zip` 的哈希（构建号见 `$m.build`）。
 
-**注意**：`latest-lite.json` 只登记更新包。`Setup.exe` 和 `-lite-` 完整包的哈希写在对应 Release 的说明正文里，没有的话以 Release 页面附件下方的 SHA-256 标注为准。
+> 清单会随新版变化。核对你手里那个文件时，文件名里的构建号要和 `$m.build` 一致；如果对不上，说明你下载之后作者又发了新版本，重新下最新包即可，不是你下载坏了。
+
+**Setup 和 lite 完整包**：哈希不在清单里，而在 GitHub 的 Release 资产元数据中。一条命令取全：
+
+```powershell
+$rel = Invoke-RestMethod -Uri 'https://api.github.com/repos/HYY1204/HYEROOCAT-pet/releases/latest' -Headers @{ 'User-Agent' = 'hyeroocat-verify' }
+$rel.assets | Select-Object name, digest
+```
+
+输出里 `digest` 形如 `sha256:1ea40d8a…`，冒号后面那 64 位就是哈希。核对旧版本时，把 `releases/latest` 换成 `releases/tags/v<版本号>`。
+
+> Release 页面上不一定把哈希显示出来，但 API 里一定有。GitHub 记录的哈希对应服务器上那个文件；作者若重新上传资产，哈希会跟着变。
 
 ## 4. 逐字符比对
 
@@ -71,12 +81,13 @@ if ($file -eq $m.sha256) { 'OK 校验通过' } else { "不一致！文件=$file 
 
 - **大小写不敏感**。`6A6E66…` 和 `6a6e66…` 是同一个值，不用为此判失败。
 - **必须逐字符一致**，不能只看前几位或后几位。差一位就是不同的文件。
+- 核对 Setup / lite 完整包时，把上面的 `$m.sha256` 换成 `$rel.assets` 里对应文件 `digest` 冒号后的那一段。
 - 手动比对时建议分成 4 段（每段 16 位）对着看，比一次看 64 位可靠。
 
 ## 5. 校验不通过怎么办
 
 1. **立即停止安装**，不要双击运行。
-2. 删除该文件（以及同名的 `.part` 临时文件）。
+2. 删除该文件。如果是客户端自动下载的，还留着同名的 `.part` 文件，一起删掉。
 3. 从官方 Release 页重新下载；如果反复不一致，说明下载链路可能被篡改或缓存了旧文件。
 4. 到 [Issues](https://github.com/HYY1204/HYEROOCAT-pet/issues) 反馈，附上：文件名、你算出的哈希、官方哈希、下载地址（哪个镜像）。
 
@@ -95,6 +106,6 @@ if ($file -eq $m.sha256) { 'OK 校验通过' } else { "不一致！文件=$file 
 
 警惕：
 
-- 网盘转载、论坛附件、第三方"绿色版 / 破解版"——这些一律不是官方包，哈希必然对不上。
+- 网盘转载、论坛附件、第三方"绿色版 / 破解版"——这些不是官方包，哈希通常对不上；对不上一律别装。
 - 文件名相同不代表内容相同，最终以哈希为准。
 - 任何要求你关闭杀毒软件才能运行的"安装说明"都不要信。
