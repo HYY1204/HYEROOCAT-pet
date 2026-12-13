@@ -3,7 +3,7 @@
 HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码不在本仓库内；这里放安装包、自动更新包、更新清单和说明文档。
 
 - 下载 / 安装：[Releases](https://github.com/HYY1204/HYEROOCAT-pet/releases)
-- 更新包校验方法：[VERIFY.md](VERIFY.md)
+- 下载校验方法：[VERIFY.md](VERIFY.md)
 
 ---
 
@@ -91,7 +91,7 @@ Windows「设置 → 应用 → 已安装的应用」（Win10 叫「应用和功
 5. **校验**：下载完成后比对 `size` 与 `sha256`，不一致则丢弃。
 6. **应用**：在更新面板点「立即重启安装」后，客户端退出主进程，由 `update-apply.ps1` 替换程序文件，用户数据目录（`%USERPROFILE%\.dsh`）不受影响。**不点这个按钮，只重启电脑是不会换上新的。**
 
-因此，修改本仓库的 `latest-lite.json` 等于向所有已安装用户下发新版本。想自己核对下载包，见 [VERIFY.md](VERIFY.md)。
+因此，改这个文件等于让所有已安装用户在下次检查时看到新版本。想自己核对下载包，见 [VERIFY.md](VERIFY.md)。
 
 ## 5. 隐私说明
 
@@ -108,12 +108,12 @@ Windows「设置 → 应用 → 已安装的应用」（Win10 叫「应用和功
 
 补充说明：
 
-- 软件**没有**账号系统，不上报使用统计，不含崩溃上报。对上表之外的地址：只有你自己在「打开网站」里配置的 AI 服务商，以及安装/更新时的下载地址（GitHub、加速镜像、npm 镜像）。
+- 软件**没有**账号系统，不上报使用统计，不含崩溃上报。上表之外只会有你在「打开网站」里配置的 AI 服务商地址；另外安装或更新时可能访问 GitHub、加速镜像和 npm 镜像的下载地址。
 - 剪贴板记录、天气城市、面板设置等均保存在本机用户目录（`%USERPROFILE%\.dsh`）。卸载会连同这些数据一起删除，**无法恢复**。
 
 ## 6. 反馈
 
-- **功能建议 / 使用问题**：请使用 [Issues](https://github.com/HYY1204/HYEROOCAT-pet/issues)，写清楚系统版本（`winver` 可查）、客户端版本（右键 → 关于/更新面板，或 `%USERPROFILE%\.dsh\dsh-pet\version.json`）、复现步骤和相关日志（`%USERPROFILE%\.dsh\dsh-pet\` 下的 `launcher.log`、`update.log`）。
+- **功能建议 / 使用问题**：请使用 [Issues](https://github.com/HYY1204/HYEROOCAT-pet/issues)，写清楚系统版本（`winver` 可查）、客户端版本（右键 → 检查更新 打开的面板里能看到，或读 `%USERPROFILE%\.dsh\dsh-pet\version.json`）、复现步骤和相关日志（`%USERPROFILE%\.dsh\dsh-pet\` 下的 `launcher.log`、`update.log`）。
 - **安全问题**（更新链路、包完整性、数据外传等）：请**不要**开公开 Issue，直接在 GitHub 上联系作者 [@HYY1204](https://github.com/HYY1204) 私下说明。
 - 本仓库不接收代码 PR（源码不在此处）；文档纠错可以直接提 Issue。
 
