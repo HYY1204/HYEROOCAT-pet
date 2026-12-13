@@ -10,10 +10,7 @@
 
 ## 1. 准备工作
 
-把下载到的文件放在同一个文件夹里（本文以 `D:\Downloads` 为例），记下文件名，例如：
-
-- `HYEROOCAT-Setup-2026.12.13.10.exe`
-- `HYEROOCAT-update-2026121310.zip`
+把下载到的更新包放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-update-2026121310.zip`。
 
 ## 2. 算出文件的 SHA-256
 
