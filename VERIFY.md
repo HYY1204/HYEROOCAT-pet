@@ -1,8 +1,8 @@
-# 校验下载的更新包
+# 校验下载的文件
 
 面向普通用户。全程只用 Windows 自带的 PowerShell，不需要安装任何软件。
 
-**先说清楚能校验什么**：本仓库目前只公布**自动更新包**（`HYEROOCAT-update-<构建号>.zip`）的 SHA-256，它就写在 `latest-lite.json` 里。`Setup.exe` 和 lite 完整包没有公布哈希，无法离线核对，只能确认是从官方 Release 页下载的。
+**能校验哪些**：三种文件都查得到官方 SHA-256——更新包写在根目录的 `latest-lite.json` 里；`Setup.exe` 和 lite 完整包的哈希由 GitHub 记在 Release 资产的元数据里（第 3 节有取法）。
 
 **为什么要校验**：安装包没有代码签名，Windows 会显示"未知发布者"；自动更新链路上还要经过第三方加速中转。核哈希能确认你拿到的文件和作者发布的一模一样，没有被替换。
 
@@ -10,7 +10,7 @@
 
 ## 1. 准备工作
 
-把下载到的更新包放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-update-2026121310.zip`。
+把下载到的文件放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-Setup-2026.12.13.10.exe` 或 `HYEROOCAT-update-2026121310.zip`。
 
 ## 2. 算出文件的 SHA-256
 
@@ -31,9 +31,11 @@ SHA256          6A6E6615796E...（共 64 位）                                 
 
 把 `Hash` 列那 64 个字符复制下来。
 
+> 校验 `Setup.exe` 就把命令里的文件名换成 `HYEROOCAT-Setup-<版本号>.exe`，其它步骤一样。
+
 ## 3. 获取官方 SHA-256
 
-官方哈希只有一个来源：本仓库根目录的 `latest-lite.json`。国内直连 `raw.githubusercontent.com` 常常不通，用下面的方式取（走 GitHub API，一般可直连）：
+**更新包**：哈希在根目录的 `latest-lite.json`。国内直连 `raw.githubusercontent.com` 常常不通，用下面的方式取（走 GitHub API，一般可直连）：
 
 ```powershell
 $r = Invoke-RestMethod -Uri 'https://api.github.com/repos/HYY1204/HYEROOCAT-pet/contents/latest-lite.json' -Headers @{ 'User-Agent' = 'hyeroocat-verify' }
@@ -53,7 +55,16 @@ $m.sha256
 
 `$m.sha256` 对应的就是 `HYEROOCAT-update-<构建号>.zip` 的哈希（构建号见 `$m.build`）。
 
-**注意**：`latest-lite.json` 只登记更新包。`Setup.exe` 和 lite 完整包目前没有公布哈希，所以这两样没法像更新包那样离线核对；能做的只有确认下载来源是本仓库的 Release 页，以及安装后确认客户端版本号与 Release 一致。
+**Setup 和 lite 完整包**：哈希不在清单里，而在 GitHub 的 Release 资产元数据中。一条命令取全：
+
+```powershell
+$rel = Invoke-RestMethod -Uri 'https://api.github.com/repos/HYY1204/HYEROOCAT-pet/releases/latest' -Headers @{ 'User-Agent' = 'hyeroocat-verify' }
+$rel.assets | Select-Object name, digest
+```
+
+输出里 `digest` 形如 `sha256:1ea40d8a…`，冒号后面那 64 位就是哈希。核对旧版本时，把 `releases/latest` 换成 `releases/tags/v<版本号>`。
+
+> Release 页面上不一定把哈希显示出来，但 API 里一定有；资产上传后哈希不可更改。
 
 ## 4. 逐字符比对
 
@@ -68,6 +79,7 @@ if ($file -eq $m.sha256) { 'OK 校验通过' } else { "不一致！文件=$file 
 
 - **大小写不敏感**。`6A6E66…` 和 `6a6e66…` 是同一个值，不用为此判失败。
 - **必须逐字符一致**，不能只看前几位或后几位。差一位就是不同的文件。
+- 核对 Setup / lite 完整包时，把上面的 `$m.sha256` 换成 `$rel.assets` 里对应文件 `digest` 冒号后的那一段。
 - 手动比对时建议分成 4 段（每段 16 位）对着看，比一次看 64 位可靠。
 
 ## 5. 校验不通过怎么办
