@@ -2,7 +2,7 @@
   "channel": "lite",
   "version": "2026.12.15.1",
   "build": 2026121501,
-  "pubDate": "2026-12-14T19:11:53.238Z",
+  "pubDate": "2026-12-14T19:19:15.729Z",
   "size": 45261962,
   "sha256": "2b799dd38cf4d828db88722bc9c83fc28d98427a0dac65c7f4b48d2adb74d635",
   "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.1/HYEROOCAT-update-2026121501.zip",
@@ -11,9 +11,7 @@
     "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.1/HYEROOCAT-update-2026121501.zip"
   ],
   "notes": [
-    "清理旧桌宠形象残留素材，安装包/更新包不再包含旧素材",
-    "托盘图标改为 HYEROOCAT 形象",
-    "托盘菜单不再显示隐藏的旧宠物"
+    "形象优化"
   ],
-  "sig": "YIPyfYbTw9EHcTVAwkbUj3TqljJ3FuuDQkbtSJ0hE+1+M++YKgWYheFtyr6dtM+b4XoRRZyjMKE/XVfRKu5NBg=="
+  "sig": "3uPkBUVww8xv3pyObUtnigcb06/AZvtWIlgH1ce4bjbTxKFI/LBmiKqGfl401xh2eOYQLeN3NpaCb/ChAnRlAw=="
 }
