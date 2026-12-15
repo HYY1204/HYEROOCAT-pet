@@ -1,17 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.13",
-  "build": 2026121513,
-  "pubDate": "2026-12-15T13:25:57.374Z",
-  "size": 46326023,
-  "sha256": "2e93d60bd92beb15c73b88ad4db93bef7ef7e801714f58b9682cbdce6992fe6c",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.13/HYEROOCAT-update-2026121513.zip",
+  "version": "2026.12.16.1",
+  "build": 2026121601,
+  "pubDate": "2026-12-15T19:02:40.237Z",
+  "size": 48410589,
+  "sha256": "24d22c5e35a28ebc57e159813dba09623d79a9bb1afb0441fcc3cbc692465c4a",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.1/HYEROOCAT-update-2026121601.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.13/HYEROOCAT-update-2026121513.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.13/HYEROOCAT-update-2026121513.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.1/HYEROOCAT-update-2026121601.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.1/HYEROOCAT-update-2026121601.zip"
   ],
   "notes": [
-    "安装页面、卸载提醒页和托盘菜单改为按屏幕占比缩放（以 1920×1080 为基准）"
+    "新增小动作「万圣节捣蛋」：女巫帽、紫色斗篷和领口蝴蝶结，配上小幽灵、星星、南瓜灯和糖果",
+    "新增小动作「圣诞雪景」：圣诞帽、红绿条纹围巾，飘雪并堆起小雪人"
   ],
-  "sig": "6uUUw5ZEr5qYbXWMKYfopyfn2jeOwK9nELk1EIUUTWgn/b+sc9HWNZIOdFMZFUtTLDyVnuUlId6n/ummR7qWDw=="
+  "sig": "w43lMYpvnCobKQ38SAxW8jsA/ivg0k/MCbiUys5UPZAKntXSVK8S+7Ze+H234lV/N0fjKKPTvfAJ6SR93mO1DA=="
 }
