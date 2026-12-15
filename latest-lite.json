@@ -1,17 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.6",
-  "build": 2026121506,
-  "pubDate": "2026-12-15T07:13:28.080Z",
-  "size": 46392605,
-  "sha256": "9af97e569dd056d11aade5ab4f7f344908088006decacf9f9a9baab284710122",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip",
+  "version": "2026.12.15.7",
+  "build": 2026121507,
+  "pubDate": "2026-12-15T07:41:16.567Z",
+  "size": 46323406,
+  "sha256": "2bcf9db71e1ca9935f6e085e3ff27b705ed7fb6125034142488c8347479327af",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip"
   ],
   "notes": [
-    "修复托盘「卸载桌宠」导致卡死/无响应，改为弹出卸载提醒页面确认"
+    "修复卸载提醒页点「卸载」报找不到文件的问题",
+    "修复启动桌宠时窗口闪一下的问题（隐藏启动器不再创建控制台窗口）"
   ],
-  "sig": "jh2OazIXJuT2eFXulJbayEsTfjZDFUAIqtSZvkQUOtc41O373ys39Gwu+Qm0uKu98CJxfnsgJPCn6353b1++DA=="
+  "sig": "DQ6hTflU8E5madhkcEgPgqACT4DfBbk+24BCswRYZQx5C9+AXQDxf8j0+FWUg/rsVhB00CB5Kis499uwF7ZnCQ=="
 }
