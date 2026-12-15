@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.10",
-  "build": 2026121510,
-  "pubDate": "2026-12-15T09:43:28.324Z",
-  "size": 46325575,
-  "sha256": "e84332c1ea206b978f03ce6b908a289cc7a74515ebdb6c19ede17102593eb8f5",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.10/HYEROOCAT-update-2026121510.zip",
+  "version": "2026.12.15.11",
+  "build": 2026121511,
+  "pubDate": "2026-12-15T11:24:14.414Z",
+  "size": 46326035,
+  "sha256": "b020e50d5a03945bba7215999781815cd00415049dd3ba27a780e1a00189a0b1",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.11/HYEROOCAT-update-2026121511.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.10/HYEROOCAT-update-2026121510.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.10/HYEROOCAT-update-2026121510.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.11/HYEROOCAT-update-2026121511.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.11/HYEROOCAT-update-2026121511.zip"
   ],
   "notes": [
-    "托盘右键菜单改为自绘菜单，关闭桌宠/卸载桌宠字号加大"
+    "修复高分屏下卸载提醒页面和托盘菜单偏小（按系统 DPI 缩放）"
   ],
-  "sig": "fZvRcsSTIFMc8fPibguFnPTnA5l9G8EPmxCUe5U1Mm8Wd9ZjDQVhiI4eP68M26jMfXh5xED5oxpCoVg8hmS1Dg=="
+  "sig": "4jO//EAuyn2LfrVOVJPjB6BSstdDMvDF3wBrNLq71Msqm2aacq4f9wtshGk0mQWW9hXa+Cj47t+bmuOSXbR3DA=="
 }
