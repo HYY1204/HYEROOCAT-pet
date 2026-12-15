@@ -1,18 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.7",
-  "build": 2026121507,
-  "pubDate": "2026-12-15T07:41:16.567Z",
-  "size": 46323406,
-  "sha256": "2bcf9db71e1ca9935f6e085e3ff27b705ed7fb6125034142488c8347479327af",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip",
+  "version": "2026.12.15.8",
+  "build": 2026121508,
+  "pubDate": "2026-12-15T08:42:03.554Z",
+  "size": 46323590,
+  "sha256": "229261acc8b15b74b1c132b97ff88f7cd62b682303c60f62f239d1e7c010a2db",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.7/HYEROOCAT-update-2026121507.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip"
   ],
   "notes": [
-    "修复卸载提醒页点「卸载」报找不到文件的问题",
-    "修复启动桌宠时窗口闪一下的问题（隐藏启动器不再创建控制台窗口）"
+    "修复安装后首次启动时左上角白框一闪而过（窗口定位完成后再显示，并设透明背景）"
   ],
-  "sig": "DQ6hTflU8E5madhkcEgPgqACT4DfBbk+24BCswRYZQx5C9+AXQDxf8j0+FWUg/rsVhB00CB5Kis499uwF7ZnCQ=="
+  "sig": "1uy7nnkomRgMIxrhBG1fSFq001ttoY4jl8Ry4okOS9qrgZjJK23NZgMjKOoBA3V6zkuOT/Wx0HyU4+MqfQ2UAA=="
 }
