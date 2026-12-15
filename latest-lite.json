@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.5",
-  "build": 2026121505,
-  "pubDate": "2026-12-15T06:20:50.069Z",
-  "size": 46388175,
-  "sha256": "36f95d6e2d6131beaf6eb76c2fa6aa391752a4b57aafffa827207597535ce3ab",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.5/HYEROOCAT-update-2026121505.zip",
+  "version": "2026.12.15.6",
+  "build": 2026121506,
+  "pubDate": "2026-12-15T07:13:28.080Z",
+  "size": 46392605,
+  "sha256": "9af97e569dd056d11aade5ab4f7f344908088006decacf9f9a9baab284710122",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.5/HYEROOCAT-update-2026121505.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.5/HYEROOCAT-update-2026121505.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.6/HYEROOCAT-update-2026121506.zip"
   ],
   "notes": [
-    "对话接入实时汇率（美元/欧元/日元/港币/英镑/韩元兑人民币，每日更新，带截至时间）"
+    "修复托盘「卸载桌宠」导致卡死/无响应，改为弹出卸载提醒页面确认"
   ],
-  "sig": "K0GNjoWopSC/ZrqsaOqOFrQUwJLXsbCsWcWUH+1zuqtzINPBCITzH09akapHSEEC3sUJ9Aw41iWyxpHZRdu6DQ=="
+  "sig": "jh2OazIXJuT2eFXulJbayEsTfjZDFUAIqtSZvkQUOtc41O373ys39Gwu+Qm0uKu98CJxfnsgJPCn6353b1++DA=="
 }
