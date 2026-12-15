@@ -1,18 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.2",
-  "build": 2026121502,
-  "pubDate": "2026-12-15T04:27:02.886Z",
+  "version": "2026.12.15.3",
+  "build": 2026121503,
+  "pubDate": "2026-12-15T04:38:52.611Z",
   "size": 46386705,
-  "sha256": "687e2d59b1f5ff566f140198f37a6a5e41542ba859303717254e88d747ead0b0",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.2/HYEROOCAT-update-2026121502.zip",
+  "sha256": "59ed33b9e20e0d5465f294396951b6f0f54b428a12556737e4d6749e9a98654f",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.3/HYEROOCAT-update-2026121503.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.2/HYEROOCAT-update-2026121502.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.2/HYEROOCAT-update-2026121502.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.3/HYEROOCAT-update-2026121503.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.3/HYEROOCAT-update-2026121503.zip"
   ],
   "notes": [
-    "右键托盘菜单新增「关闭桌宠」「卸载桌宠」，卸载前会先确认；托盘上的宠物名不能再误点取消",
-    "小动作新增「淋雨」：雨滴+打雷闪电，和别的小动作一样随机播放"
+    "更新使用说明与 README 中的卸载方式（补充托盘菜单「卸载桌宠」）"
   ],
-  "sig": "0HsONTV3Rh2BtLK+zzFq041KoNoAlSlCC4BFxvg/Wui3Zfv+35mEXxTpoCr8S8GlZiqx0DrdipJ8DROSE5uQBw=="
+  "sig": "Ow4peHsqAA5bAdlRMl0jlVMLWXMw3hAF6YwKIDkSxq3OwU1np0PuufA7SZG5m6mkVvDiIaoOGKHLXdTPgMWEAQ=="
 }
