@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.15.8",
-  "build": 2026121508,
-  "pubDate": "2026-12-15T08:42:03.554Z",
-  "size": 46323590,
-  "sha256": "229261acc8b15b74b1c132b97ff88f7cd62b682303c60f62f239d1e7c010a2db",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip",
+  "version": "2026.12.15.9",
+  "build": 2026121509,
+  "pubDate": "2026-12-15T09:19:53.645Z",
+  "size": 46323589,
+  "sha256": "2492ff9e4edac01cc0982436db5435e8669a3ca0fc37be41dbea11027887481a",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.9/HYEROOCAT-update-2026121509.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.8/HYEROOCAT-update-2026121508.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.9/HYEROOCAT-update-2026121509.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.15.9/HYEROOCAT-update-2026121509.zip"
   ],
   "notes": [
-    "修复安装后首次启动时左上角白框一闪而过（窗口定位完成后再显示，并设透明背景）"
+    "安装页面与卸载提醒页面统一尺寸和圆角（690×440、22px 圆角）"
   ],
-  "sig": "1uy7nnkomRgMIxrhBG1fSFq001ttoY4jl8Ry4okOS9qrgZjJK23NZgMjKOoBA3V6zkuOT/Wx0HyU4+MqfQ2UAA=="
+  "sig": "1eds7aNFZ+xaP1AFamhygfsnsvJYnK2dQAFXMCvbFP9ZGxIkRldQl+RUKHN79BQUNtLUrSOSUWnC083eloRwAg=="
 }
