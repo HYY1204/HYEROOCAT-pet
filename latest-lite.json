@@ -1,17 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.16.2",
-  "build": 2026121602,
-  "pubDate": "2026-12-16T12:08:51.994Z",
-  "size": 48406305,
-  "sha256": "7b4714bdfd31ce52e813589b8a54b57aac0bfa3377e781b2dda0cc7648818c06",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.2/HYEROOCAT-update-2026121602.zip",
+  "version": "2026.12.16.3",
+  "build": 2026121603,
+  "pubDate": "2026-12-16T14:07:41.463Z",
+  "size": 48413463,
+  "sha256": "a926a264817511870525ea801e5dd0d7725326bd4964806a3525da4be3f22b01",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.2/HYEROOCAT-update-2026121602.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.2/HYEROOCAT-update-2026121602.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip"
   ],
   "notes": [
-    "修复「万圣节捣蛋」南瓜灯的嘴位置偏低、看起来不在南瓜上的问题"
+    "修复「万圣节捣蛋」帽檐下多出一块帽身的问题",
+    "关掉「自动随机播放」后，可在小动作里选一个打 ✓ 一直循环播放（再点一次取消）"
   ],
-  "sig": "9w/PgRTV3W1XsU/svKc6Br2F1Y4L1k8DeARxwX3mrWYDq/E4s1Pso50uEJVq0Bysh2cOoFg2COqmXrpXSRWzDg=="
+  "sig": "/XL+SLoy44AWuQJq5Dfx8IjcZJg778lrRpEaiyJv0PuSub1dFD0xDhh75Dk5VvpTXSk0Q91UT5YmwNTXS6OYAQ=="
 }
