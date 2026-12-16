@@ -1,18 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.16.3",
-  "build": 2026121603,
-  "pubDate": "2026-12-16T14:07:41.463Z",
-  "size": 48413463,
-  "sha256": "a926a264817511870525ea801e5dd0d7725326bd4964806a3525da4be3f22b01",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip",
+  "version": "2026.12.17.1",
+  "build": 2026121701,
+  "pubDate": "2026-12-16T21:37:53.299Z",
+  "size": 49498892,
+  "sha256": "f616d97a2b47f8e7009dc32a2bfbfc1147a6a8fdb24bf5743915e2a5f40290e0",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.16.3/HYEROOCAT-update-2026121603.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip"
   ],
   "notes": [
-    "修复「万圣节捣蛋」帽檐下多出一块帽身的问题",
-    "关掉「自动随机播放」后，可在小动作里选一个打 ✓ 一直循环播放（再点一次取消）"
+    "新增小动作「夏日海滩」：草帽蝴蝶结、珍珠海星项链，配上椰子、贝壳和浪花"
   ],
-  "sig": "/XL+SLoy44AWuQJq5Dfx8IjcZJg778lrRpEaiyJv0PuSub1dFD0xDhh75Dk5VvpTXSk0Q91UT5YmwNTXS6OYAQ=="
+  "sig": "dpUkgT3vbkLATJHgoS/IDbZCjDoSs4bZCzWEV2hM3KZz7xD/NUMh5eizzF6Nd5FQLJh+ukmquZFfNThO1wXcCA=="
 }
