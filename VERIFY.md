@@ -64,7 +64,7 @@ $rel = Invoke-RestMethod -Uri 'https://api.github.com/repos/HYY1204/HYEROOCAT-pe
 $rel.assets | Select-Object name, digest
 ```
 
-输出里 `digest` 形如 `sha256:1ea40d8a…`，冒号后面那 64 位就是哈希。核对旧版本时，把 `releases/latest` 换成 `releases/tags/v<版本号>`。
+输出里 `digest` 形如 `sha256:1ea40d8a…`，冒号后面那 64 位就是哈希。（仓库只保留当前最新版本的 Release。）
 
 > Release 页面上不一定把哈希显示出来，但 API 里一定有。GitHub 记录的哈希对应服务器上那个文件；作者若重新上传资产，哈希会跟着变。
 
