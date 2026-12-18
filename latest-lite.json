@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.17.1",
-  "build": 2026121701,
-  "pubDate": "2026-12-16T21:37:53.299Z",
-  "size": 49498892,
-  "sha256": "f616d97a2b47f8e7009dc32a2bfbfc1147a6a8fdb24bf5743915e2a5f40290e0",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip",
+  "version": "2026.12.18.1",
+  "build": 2026121801,
+  "pubDate": "2026-12-18T14:26:10.876Z",
+  "size": 49498891,
+  "sha256": "a23b0c878e2ff21fe68aa462fb8dc0d7767bed441883764f09d6ef56a7e2236b",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.18.1/HYEROOCAT-update-2026121801.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.17.1/HYEROOCAT-update-2026121701.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.18.1/HYEROOCAT-update-2026121801.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.18.1/HYEROOCAT-update-2026121801.zip"
   ],
   "notes": [
-    "新增小动作「夏日海滩」：草帽蝴蝶结、珍珠海星项链，配上椰子、贝壳和浪花"
+    "安装器：安装成功后自动删除桌面上的 Setup 安装包（含旧版本残留的 HYEROOCAT-Setup-*.exe），不再和桌宠快捷方式图标混淆"
   ],
-  "sig": "dpUkgT3vbkLATJHgoS/IDbZCjDoSs4bZCzWEV2hM3KZz7xD/NUMh5eizzF6Nd5FQLJh+ukmquZFfNThO1wXcCA=="
+  "sig": "369tM8QNlq9RR8Z/NNDrcZHCC0Lav25TN/cE4jZG0EIXcTqz3btvOB64IzFJpzcUlFOvHZcmKTm81vwbsoyWAw=="
 }
