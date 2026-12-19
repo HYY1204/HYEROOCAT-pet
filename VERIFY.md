@@ -10,7 +10,7 @@
 
 ## 1. 准备工作
 
-把下载到的文件放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-Setup-2026.12.18.1.exe` 或 `HYEROOCAT-update-2026121801.zip`。
+把下载到的文件放在 `D:\Downloads`（或你习惯的位置），记下文件名，例如 `HYEROOCAT-Setup-2026.12.19.1.exe` 或 `HYEROOCAT-update-2026121901.zip`。
 
 ## 2. 算出文件的 SHA-256
 
@@ -18,7 +18,7 @@
 
 ```powershell
 cd D:\Downloads
-Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121801.zip
+Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121901.zip
 ```
 
 输出类似：
@@ -73,7 +73,7 @@ $rel.assets | Select-Object name, digest
 把两个 64 位字符串放在一起看。PowerShell 里最省事的做法：
 
 ```powershell
-$file = (Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121801.zip).Hash
+$file = (Get-FileHash -Algorithm SHA256 .\HYEROOCAT-update-2026121901.zip).Hash
 if ($file -eq $m.sha256) { 'OK 校验通过' } else { "不一致！文件=$file 官方=$($m.sha256)" }
 ```
 
