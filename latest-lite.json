@@ -1,21 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.20.1",
-  "build": 2026122001,
-  "pubDate": "2026-12-19T22:31:37.105Z",
-  "size": 50136382,
-  "sha256": "49aca2ad06e62550590d48520fbdf05a207ed3a13c9e8702f77280bf1d55f523",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.1/HYEROOCAT-update-2026122001.zip",
+  "version": "2026.12.20.2",
+  "build": 2026122002,
+  "pubDate": "2026-12-19T23:24:24.981Z",
+  "size": 49991499,
+  "sha256": "af42ae7a58816990ea6abe418961aae0c2b6842e4fb07cbc66e77c4e0d0e90ae",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.1/HYEROOCAT-update-2026122001.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.1/HYEROOCAT-update-2026122001.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip"
   ],
   "notes": [
-    "右键菜单新增预测锥：斜穿其他菜单项去子菜单时不再被抢走，锥内停 300ms 才切换，移出立即切换",
-    "右键菜单分组：新增细线分隔线，计时器移到「外设电量显示」下方",
-    "右键菜单细节：细线箭头/勾选图标并靠右对齐，展开分支持续高亮，150ms 淡入与无障碍语义",
-    "界面配色更新：菜单、气泡、对话、天气、监控、倒数日、置物架、更新/调节大小等浮层换新色板；倒数日保留紫色主题，天气/监控保留原强调色，实时翻译与填 Key 弹窗保持原配色（Key 弹窗圆角改为与安装/卸载页一致的 22px）",
-    "计时器：菜单去掉「停止计时」，改为点击计时气泡弹出「继续计时 / 停止计时」选择；自定义倒计时输入框移到计时气泡位置并与硬件监控底线对齐；计时/倒计时期间暂停自动小动作，到点不再额外播小动作动画"
+    "安装包「使用说明」更新：按当前菜单分组顺序重排，新增「外观」「检查更新」条目，小动作列表补全为 12 个",
+    "使用说明里的计时器改为新交互：点计时气泡弹出「继续计时 / 停止计时」，计时 / 倒计时期间暂停自动小动作"
   ],
-  "sig": "EDelHybfVuJaETko41siVgPlDbEWOeye3rX57g5gxQGZrptAyNoZDkIxqbjjnUK60Zu2NNdF2TuuuWLQuR2QDA=="
+  "sig": "9l2xIgjnWSqBN3iDoYkhD7NtrErlhvjhAI4HpIQbSqrif5CqomK+q2lwe64048hOFIIFC09OecX95VQWSJEDBA=="
 }
