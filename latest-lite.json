@@ -1,18 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.20.2",
-  "build": 2026122002,
-  "pubDate": "2026-12-19T23:24:24.981Z",
-  "size": 49991499,
-  "sha256": "af42ae7a58816990ea6abe418961aae0c2b6842e4fb07cbc66e77c4e0d0e90ae",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip",
+  "version": "2026.12.20.3",
+  "build": 2026122003,
+  "pubDate": "2026-12-20T01:58:41.963Z",
+  "size": 49991509,
+  "sha256": "21d99d395de40b61cc1fe8fcecc10024a94ed9a48645df765874a6b6facf89aa",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.3/HYEROOCAT-update-2026122003.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.2/HYEROOCAT-update-2026122002.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.3/HYEROOCAT-update-2026122003.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.3/HYEROOCAT-update-2026122003.zip"
   ],
   "notes": [
-    "安装包「使用说明」更新：按当前菜单分组顺序重排，新增「外观」「检查更新」条目，小动作列表补全为 12 个",
-    "使用说明里的计时器改为新交互：点计时气泡弹出「继续计时 / 停止计时」，计时 / 倒计时期间暂停自动小动作"
+    "工作站卡片：删除按钮「×」改为垂直居中，标题文字右侧留出间距，不再被删除按钮遮挡"
   ],
-  "sig": "9l2xIgjnWSqBN3iDoYkhD7NtrErlhvjhAI4HpIQbSqrif5CqomK+q2lwe64048hOFIIFC09OecX95VQWSJEDBA=="
+  "sig": "fO+LkcxOhQw1wfcZBgLs/elSoZCjGoRLi+ZXtHG0xAWAdEPuCG0+ReWuO2ABTRqAEVZpwiqPhJVvP2J3QJC2CQ=="
 }
