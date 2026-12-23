@@ -1,20 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.24.1",
-  "build": 2026122401,
-  "pubDate": "2026-12-23T20:04:29.103Z",
-  "size": 51037583,
-  "sha256": "bd830f7a6ffc5ac38cf294c34c3788dc4796449fe8fe1b7520d4f40516ef8499",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip",
+  "version": "2026.12.24.2",
+  "build": 2026122402,
+  "pubDate": "2026-12-23T20:25:54.123Z",
+  "size": 51037676,
+  "sha256": "16c64cd2782d1ae8a17b61775f1a6c87c74a0169f96d677995a0ba1f2deb5bdc",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip"
   ],
   "notes": [
-    "新增「插件」功能：右键菜单「对话」下方新增「插件」入口，可打开插件管理面板，查看插件库并一键添加、启用/停用或删除插件",
-    "已添加并启用的插件会出现在右键菜单「工具」栏末尾的「插件功能」分组里，点击即可打开该插件自己的面板；没有插件时菜单不变",
-    "插件面板独立运行（沙箱隔离），支持保存文件到桌面、读取外观主题、复制文本、打开链接；较重的任务由插件自带脚本在后台完成",
-    "插件库支持在线拉取最新列表，打开面板自动刷新；已装旧版会显示「更新」"
+    "使用说明补充「插件」「外设电量显示」等章节并重排编号",
+    "倒数日：日期手动输入新增「年份 + 简写月日」写法，如 202731 → 2027-03-01、2027125 → 2027-01-25"
   ],
-  "sig": "mAFr6yDH3nfl12aVu+MSePvblMU3TvemA3LSAu5XRNNudnAfWyEKTfJS2iYDFJZtH08LoJyTAhD6sYERjr/QAw=="
+  "sig": "Z/vMWLIEWu2qkw+X4FZ/v5LvT8fVNrvmIzJxbygoaEcSO5yIYETNRy+PSC4fskQ6KWofQm7I4l6V1s+QhH+CDA=="
 }
