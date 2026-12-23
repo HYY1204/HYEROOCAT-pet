@@ -1,20 +1,20 @@
 {
   "channel": "lite",
-  "version": "2026.12.20.4",
-  "build": 2026122004,
-  "pubDate": "2026-12-20T14:02:08.787Z",
-  "size": 49996463,
-  "sha256": "20cf88f50676764f7964a9cae8da1df97a76ab4291364ff49b3fed05cfbb4c38",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.4/HYEROOCAT-update-2026122004.zip",
+  "version": "2026.12.24.1",
+  "build": 2026122401,
+  "pubDate": "2026-12-23T20:04:29.103Z",
+  "size": 51037583,
+  "sha256": "bd830f7a6ffc5ac38cf294c34c3788dc4796449fe8fe1b7520d4f40516ef8499",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.4/HYEROOCAT-update-2026122004.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.20.4/HYEROOCAT-update-2026122004.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.1/HYEROOCAT-update-2026122401.zip"
   ],
   "notes": [
-    "倒数日：日期支持手动输入（可省略年份默认当年，支持 1-25 / 125 / 15 等个位月写法），选好的日期按 Backspace / Delete 可清空，日期格式错误提示切到名称框自动消失",
-    "倒数日：日历左右箭头可长按连续翻月/翻年；退出再进面板自动还原；标题最多预览 5 个字（被省略的行悬停可看完整名称），日期与天数整齐对齐，表单与提示排版优化",
-    "所有头顶面板（倒数日、天气详情、天气地区、硬件详情、置物架 / 剪贴板 / 工作站）底边统一对齐倒数日胶囊，内容变高变矮只向上扩展；打开任意头顶面板时余额气泡自动隐藏，关闭后恢复",
-    "右键菜单：「外观」与「回到初始位置」调换位置（显示位置 → 外观 → 回到初始位置）"
+    "新增「插件」功能：右键菜单「对话」下方新增「插件」入口，可打开插件管理面板，查看插件库并一键添加、启用/停用或删除插件",
+    "已添加并启用的插件会出现在右键菜单「工具」栏末尾的「插件功能」分组里，点击即可打开该插件自己的面板；没有插件时菜单不变",
+    "插件面板独立运行（沙箱隔离），支持保存文件到桌面、读取外观主题、复制文本、打开链接；较重的任务由插件自带脚本在后台完成",
+    "插件库支持在线拉取最新列表，打开面板自动刷新；已装旧版会显示「更新」"
   ],
-  "sig": "0pl5MCIAx+RzO9qmAlBXbzxoivlYwLjmK7ECVqfcZZ0DPbGClqm8sZidVyCD0nmwobpSa4gioZhFhDMWiGPGCg=="
+  "sig": "mAFr6yDH3nfl12aVu+MSePvblMU3TvemA3LSAu5XRNNudnAfWyEKTfJS2iYDFJZtH08LoJyTAhD6sYERjr/QAw=="
 }
