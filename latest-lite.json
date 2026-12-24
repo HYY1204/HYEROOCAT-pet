@@ -1,18 +1,22 @@
 {
   "channel": "lite",
-  "version": "2026.12.24.2",
-  "build": 2026122402,
-  "pubDate": "2026-12-23T20:25:54.123Z",
-  "size": 51037676,
-  "sha256": "16c64cd2782d1ae8a17b61775f1a6c87c74a0169f96d677995a0ba1f2deb5bdc",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip",
+  "version": "2026.12.24.3",
+  "build": 2026122403,
+  "pubDate": "2026-12-24T03:35:33.206Z",
+  "size": 50926932,
+  "sha256": "c41de4d1101c0fa9b811528dcb4d83f15149bcfe42cc2078ff2b3695d345dae8",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.3/HYEROOCAT-update-2026122403.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.2/HYEROOCAT-update-2026122402.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.3/HYEROOCAT-update-2026122403.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.24.3/HYEROOCAT-update-2026122403.zip"
   ],
   "notes": [
-    "使用说明补充「插件」「外设电量显示」等章节并重排编号",
-    "倒数日：日期手动输入新增「年份 + 简写月日」写法，如 202731 → 2027-03-01、2027125 → 2027-01-25"
+    "修复插件功能入口排序：lite 版「插件功能」分组现在正确排在「计时器」下面、工具栏末尾",
+    "插件运行面板支持按内容自动收放高度：提醒页变成紧凑小卡片，不再是大白卡片、也没有滚动条",
+    "插件宿主新增启动/停用生命周期：重启桌宠后插件后台提醒会自动运行，停用/更新时自动清理旧定时器",
+    "优化插件管理面板：每个插件改为完整圆角卡片边框，深浅色下边界都更清晰",
+    "修复置物架入口（应援棒）、硬件监控气泡、天气气泡与猫同帧出现：应援棒不再从别处闪现，监控气泡不再先压在天气上",
+    "打开插件管理/运行面板时，已打开的置物架面板会自动收起"
   ],
-  "sig": "Z/vMWLIEWu2qkw+X4FZ/v5LvT8fVNrvmIzJxbygoaEcSO5yIYETNRy+PSC4fskQ6KWofQm7I4l6V1s+QhH+CDA=="
+  "sig": "caj9nJUUEubUb2v3TLblEqvda5XaF12NfEXLkJ46S9tCRPe3xhCl+xEpzqjvkLnisUg6r5Dg0PTqXC/x0HPgAw=="
 }
