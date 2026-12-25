@@ -1,24 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.26.1",
-  "build": 2026122601,
-  "pubDate": "2026-12-25T22:34:54.563Z",
-  "size": 55993090,
-  "sha256": "e76a05ef5047c126f1984e700dfeed6fa9b1f18a28606977c8e0c9bece5c1c9c",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.1/HYEROOCAT-update-2026122601.zip",
+  "version": "2026.12.26.2",
+  "build": 2026122602,
+  "pubDate": "2026-12-25T23:15:26.840Z",
+  "size": 55995234,
+  "sha256": "09ccf50234e2b42c1c973a0554ab1051ba904eb9e74d3624dd36a681accc505f",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.2/HYEROOCAT-update-2026122602.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.1/HYEROOCAT-update-2026122601.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.1/HYEROOCAT-update-2026122601.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.2/HYEROOCAT-update-2026122602.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.2/HYEROOCAT-update-2026122602.zip"
   ],
   "notes": [
-    "桌宠：插件管理面板「已添加」改为按添加时间从早到晚排列；右键菜单「插件功能」按启用时间排列，关闭再打开会排到最下面",
-    "桌宠：插件运行面板支持跟随插件自定义背景——按背景主色自动适配深浅文字/边框，或直接用背景原图虚化作底，切换插件自动恢复默认外观",
-    "音乐播放器插件：歌单、喜欢、自建歌单与手机 App 双向同步；歌单支持搜索、排序、多选移除和批量添加；新增搜索历史、热门搜索、最近播放入口和后台自动加载更多",
-    "音乐播放器插件：播放页新增经典、卡拉OK、时间轴、逐字弹现四种歌词样式，按实际演唱逐字染色，支持自定义歌词颜色；支持播放页背景、切歌淡入淡出、QQ 音乐断点续播",
-    "音乐播放器插件：歌曲封面改用缩略图并预加载；登录后自动缓存全部歌单歌曲、喜欢状态、热门搜索等，账号不退下次打开直接显示不再等待",
-    "音乐播放器插件：界面与交互优化——音量按钮滚轮调节、按钮即时反馈、页面切换动效、播放列表顶部显示歌曲来源",
-    "大学课程表插件：内置全国 2890 所高校教务地址，支持正方教务接口与课表页面解析导入，提供周课表/列表、学期与开学日期、上课前提醒和逐节时间自定义；登录教务窗口改为在当前屏幕居中并置顶显示，首次登录也能正常弹出；更新图标",
-    "二维码树插件：图标更新为像素二维码风格"
+    "修复桌宠更新后已添加插件本体未同步的问题：更新流程和桌宠启动时会自动把已添加插件刷新到插件库里的新版本，并保留插件数据和启用状态",
+    "修复二维码树、大学课程表图标更新后已添加插件仍显示旧图标：版本号分别更新为 2.0.1 和 1.1.2，旧安装可正常收到更新"
   ],
-  "sig": "/0nAuqqQwsusO1MYo6MqnL+nv0jHQezjgzt9rfxRK51LqVhW/JbVNk/qE8G72xYmRRPu82IyoKwOohjeObBtBg=="
+  "sig": "P+R1DUUchSaYCk8SJMOIOvLcA6q4n5p9ujPhmW+OrAMeUGPSIGqcf/o5OVCuytoMUr57aJcL/cSom2dofSWIAA=="
 }
