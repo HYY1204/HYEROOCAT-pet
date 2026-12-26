@@ -1,17 +1,21 @@
 {
   "channel": "lite",
-  "version": "2026.12.27.2",
-  "build": 2026122702,
-  "pubDate": "2026-12-26T21:13:00.250Z",
-  "size": 56025122,
-  "sha256": "400c3c8cc09d52073c94497ccc1d1d35671957900bb3f519a662ca0660bd5737",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip",
+  "version": "2026.12.27.3",
+  "build": 2026122703,
+  "pubDate": "2026-12-26T22:30:53.919Z",
+  "size": 56028554,
+  "sha256": "f7f36a53131d473909505cf0a559f8b9bedd0597aa3202d26028889e13f75b04",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.3/HYEROOCAT-update-2026122703.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.3/HYEROOCAT-update-2026122703.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.3/HYEROOCAT-update-2026122703.zip"
   ],
   "notes": [
-    "插件管理面板的更新进度条颜色加深：改成实色紫蓝渐变，浅色和深色主题下都更醒目"
+    "全页面 UI 与动效优化：右键菜单、对话框、倒数日、天气、硬件监控、置物架/剪贴板/工作站、API Key 填写、检查更新、调节大小、托盘菜单、卸载提醒",
+    "所有头顶面板打开时统一原地淡入（不再上移/下坠）",
+    "余额只在右键菜单点「查看余额」时显示（约 5 秒后收起），不再自动弹出",
+    "右键菜单：「消息弹窗」移到「插件」正下方，勾选标记靠右对齐；托盘菜单支持浅色/深色",
+    "README 与使用说明同步更新"
   ],
-  "sig": "LdKqMhxkj5R52ftK8uzt6cTYFJYanGhwPdQez58x5qWKipjmGHPwRc3lLh0LCUew5fSLkA1EzlyoQn33ahOSBw=="
+  "sig": "qAesNaCBOKTbLl5pf94mGW1Fan87i1HLmxJXyfanAhUccqbv/+AN+Xl0EEYj5/PJpzuZ8rJwqyQ6nJ3V3sUTBg=="
 }
