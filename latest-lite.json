@@ -1,19 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.27.1",
-  "build": 2026122701,
-  "pubDate": "2026-12-26T20:55:31.009Z",
-  "size": 56025518,
-  "sha256": "06eba9cf14cb3d29b6f97cb24603f0fcecc8d70b279d90a70939a1ea04bfd205",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip",
+  "version": "2026.12.27.2",
+  "build": 2026122702,
+  "pubDate": "2026-12-26T21:13:00.250Z",
+  "size": 56025122,
+  "sha256": "400c3c8cc09d52073c94497ccc1d1d35671957900bb3f519a662ca0660bd5737",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.2/HYEROOCAT-update-2026122702.zip"
   ],
   "notes": [
-    "插件管理：点「更新」时面板底部显示进度条（下载、校验、写入到完成），样式与消息弹窗底部细进度条一致",
-    "插件更新和桌宠版本更新同一套逻辑：启动后先检查、之后每 10 分钟自动检查并后台预下载插件新版本（只下载不安装）",
-    "后台已预下载好时点「更新」，进度条匀速走 3 秒再写入；没下好则显示真实下载进度；更新或删除后自动清理缓存"
+    "插件管理面板的更新进度条颜色加深：改成实色紫蓝渐变，浅色和深色主题下都更醒目"
   ],
-  "sig": "iuhss4DbQOmMbQyRi+ZtiQ1L11d13VQVn0w0r0v6zd/FUnLWY5P9ZvVzAXF5WvnmpPEijTDbkb98Bk0dkCyNCg=="
+  "sig": "LdKqMhxkj5R52ftK8uzt6cTYFJYanGhwPdQez58x5qWKipjmGHPwRc3lLh0LCUew5fSLkA1EzlyoQn33ahOSBw=="
 }
