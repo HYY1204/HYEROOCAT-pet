@@ -1,20 +1,19 @@
 {
   "channel": "lite",
-  "version": "2026.12.26.3",
-  "build": 2026122603,
-  "pubDate": "2026-12-26T06:15:28.369Z",
-  "size": 56018876,
-  "sha256": "58c3afcaa0a2d50d1ac19b0ab32892ecf174943c41904807bff4b923b354a9ee",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.3/HYEROOCAT-update-2026122603.zip",
+  "version": "2026.12.27.1",
+  "build": 2026122701,
+  "pubDate": "2026-12-26T20:55:31.009Z",
+  "size": 56025518,
+  "sha256": "06eba9cf14cb3d29b6f97cb24603f0fcecc8d70b279d90a70939a1ea04bfd205",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.3/HYEROOCAT-update-2026122603.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.26.3/HYEROOCAT-update-2026122603.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.1/HYEROOCAT-update-2026122701.zip"
   ],
   "notes": [
-    "新增桌宠头顶消息弹窗：接收 Windows 系统通知，显示应用图标、应用名、标题和内容；约 6 秒自动收起、悬停暂停、点击关闭，同应用新消息立即重弹，不同应用排队依次弹出",
-    "微信等聊天软件通知识别：微信、QQ、企业微信、飞书、钉钉通过任务栏闪动识别新消息并逐条提醒；蓝牙设备连接成功时弹出「设备名 已连接」提示",
-    "消息弹窗更紧凑：应用真实图标（取不到用铃铛）、底部进度条、关闭 ×；右键菜单「消息弹窗 → 显示消息弹窗」可开关并记住状态",
-    "插件宿主增强：支持插件收起页面后后台保活播放、桌宠头顶悬浮歌词层，以及插件关闭前完成状态保存（需配合插件更新）"
+    "插件管理：点「更新」时面板底部显示进度条（下载、校验、写入到完成），样式与消息弹窗底部细进度条一致",
+    "插件更新和桌宠版本更新同一套逻辑：启动后先检查、之后每 10 分钟自动检查并后台预下载插件新版本（只下载不安装）",
+    "后台已预下载好时点「更新」，进度条匀速走 3 秒再写入；没下好则显示真实下载进度；更新或删除后自动清理缓存"
   ],
-  "sig": "t+8M63vAF/dHVDan4apCB/19ycZkjgabhfYlvmw8qdXyJR/tzcyXOx38C6nWqPrm482kVDqGqpNpQF31Mp4jCg=="
+  "sig": "iuhss4DbQOmMbQyRi+ZtiQ1L11d13VQVn0w0r0v6zd/FUnLWY5P9ZvVzAXF5WvnmpPEijTDbkb98Bk0dkCyNCg=="
 }
