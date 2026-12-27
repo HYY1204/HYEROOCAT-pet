@@ -1,19 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.27.5",
-  "build": 2026122705,
-  "pubDate": "2026-12-27T03:02:24.189Z",
-  "size": 56029511,
-  "sha256": "aca44d0ee26373a372a23b475b2d6c23ab4bfc0c81e96b84ccaec005d9f0c812",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.5/HYEROOCAT-update-2026122705.zip",
+  "version": "2026.12.27.6",
+  "build": 2026122706,
+  "pubDate": "2026-12-27T03:49:45.048Z",
+  "size": 56029525,
+  "sha256": "24bb1160b4338b7e245e92c556fdbbe01b4a46ed18f57d9a3fd9b52b404687c6",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.6/HYEROOCAT-update-2026122706.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.5/HYEROOCAT-update-2026122705.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.5/HYEROOCAT-update-2026122705.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.6/HYEROOCAT-update-2026122706.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.27.6/HYEROOCAT-update-2026122706.zip"
   ],
   "notes": [
-    "托盘菜单新增「修改 API Key」：随时重设已保存的 Key，弹窗自动带出旧 Key 并全选，剪贴板为空时点粘贴不会清空",
-    "API Key 弹窗点保存后先播完绿勾动画再关窗，不再保存瞬间就消失",
-    "README 与使用说明同步更新（查看余额处补充修改入口）"
+    "API Key 输入页注释提示：可在托盘菜单「修改 API Key」修改"
   ],
-  "sig": "5Uy0RR8F9uaYihPXIKerE5G5reh0FRqV/PLneM9kB82FWZ9v7xChUO8WjO+0pU0BIggeXXaYTvLtXM9OhTteCg=="
+  "sig": "FQitkCwh4BnvGh2WOCwI3IE4mXKRZnxqaAKLZIWEkX/4d6c9ATnn58m2Ns8vLILvzkP3STXeHh11eHj8lIcVAQ=="
 }
