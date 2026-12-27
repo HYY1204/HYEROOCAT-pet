@@ -47,7 +47,7 @@ HYEROOCAT 桌面宠物的**更新发布仓库**。软件本体不开源，源码
 **新机器**
 
 1. 打开 [Releases](https://github.com/HYY1204/HYEROOCAT-pet/releases)，选择最新版本。
-2. 下载 `HYEROOCAT-Setup-<版本号>.exe`（例如 `HYEROOCAT-Setup-2026.12.28.1.exe`）。
+2. 下载 `HYEROOCAT-Setup-<版本号>.exe`（例如 `HYEROOCAT-Setup-2026.12.28.2.exe`）。
 3. 运行安装程序，选择安装目录。安装包自带运行所需的 Node 运行时，无需额外安装环境。
 4. 若系统提示"未知发布者"，这是因为安装包未做代码签名，属预期现象。请确认是从本仓库 Release 页下载的；校验相关说明见 [VERIFY.md](VERIFY.md)。
 
@@ -72,12 +72,12 @@ Windows「设置 → 应用 → 已安装的应用」（Win10 叫「应用和功
 ```json
 {
   "channel": "lite",
-  "version": "2026.12.28.1",
-  "build": 2026122801,
-  "pubDate": "2026-12-27T20:08:40.461Z",
-  "size": 56146034,
-  "sha256": "58186d…5495f0",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.1/HYEROOCAT-update-2026122801.zip",
+  "version": "2026.12.28.2",
+  "build": 2026122802,
+  "pubDate": "2026-12-27T20:49:10.906Z",
+  "size": 56146229,
+  "sha256": "6b1578…57f24a",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip",
   "mirrors": ["…"],
   "notes": ["…"],
   "sig": "…"
