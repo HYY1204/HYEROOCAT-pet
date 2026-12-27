@@ -1,23 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.28.1",
-  "build": 2026122801,
-  "pubDate": "2026-12-27T20:08:40.461Z",
-  "size": 56146034,
-  "sha256": "58186dbcd7b60385f360e6fb62497b763ef421d0333104cd0a38dec12b5495f0",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.1/HYEROOCAT-update-2026122801.zip",
+  "version": "2026.12.28.2",
+  "build": 2026122802,
+  "pubDate": "2026-12-27T20:49:10.906Z",
+  "size": 56146229,
+  "sha256": "6b1578053a7389d4b397586d70ed9b5917f1d0adfa2bc0a2481c98f4fc57f24a",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.1/HYEROOCAT-update-2026122801.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.1/HYEROOCAT-update-2026122801.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip"
   ],
   "notes": [
-    "消息弹窗：点微信、QQ、企业微信弹窗可打开对应应用",
-    "消息弹窗：插件提醒弹窗常驻显示直到手动关闭，点击可打开插件",
-    "消息弹窗在打开菜单、面板、输入框、拖动、缩放、歌词时自动暂停，退出后恢复",
-    "修复中文输入法选词时误发送、误关闭，以及切换输入框丢失草稿",
-    "修复拖拽失焦、多指、取消时误抛掷，以及窗口监听残留",
-    "修复启动时配置加载竞态可能闪现错误提示",
-    "调节大小面板改为屏幕居中显示，不遮挡宠物"
+    "消息弹窗支持按指定时间自动关闭：按剩余时长显示进度条，悬停不暂停",
+    "课表上课提醒：提前设置多少分钟就显示多久，到上课时间自动收起，点击弹窗可打开课表"
   ],
-  "sig": "qIG862QQbLtxu5AGD5gjTV/16zmuwhzXs6fGeOOuT1ktc0Y0a+HJo1hRAzl1ZQof7YSZoOZmacPMoDh4r0IQCQ=="
+  "sig": "kw8nnHw6DAsJlijQT10Qo9cDW2DsOM866K+NEGls39Pfq6uJLFbp3FMIpyG/JXDKYYn0YtqVeFiuyjqnxF+bAQ=="
 }
