@@ -1,20 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.30.2",
-  "build": 2026123002,
-  "pubDate": "2026-12-29T17:23:35.058Z",
-  "size": 49213577,
-  "sha256": "49add99231c59bb438dd401e236c71c6122996086a7ef80d89b632b08d871171",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.2/HYEROOCAT-update-2026123002.zip",
+  "version": "2026.12.30.3",
+  "build": 2026123003,
+  "pubDate": "2026-12-29T19:00:10.754Z",
+  "size": 49214199,
+  "sha256": "fb4421d3d1b112b2480f963b086b61c1b8cd585deaed1c14dc13726ceb6e372d",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.3/HYEROOCAT-update-2026123003.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.2/HYEROOCAT-update-2026123002.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.2/HYEROOCAT-update-2026123002.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.3/HYEROOCAT-update-2026123003.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.3/HYEROOCAT-update-2026123003.zip"
   ],
   "notes": [
-    "修复插件库列表所有插件都显示默认图标的问题（插件库目录内嵌各自封面）",
-    "添加插件时也显示底部进度条",
-    "添加插件不再慢（多源并发下载、已缓存不再空等 3 秒）",
-    "修复天气搜索结果悬停时出现横向滚动条的问题"
+    "添加/更新插件改为分片解压与复制，桌宠主进程不再被卡住（避免猫消失一下）",
+    "安装成功后删除安装包逻辑加强：安装页自身也会删，失败自动重试"
   ],
-  "sig": "+a6SXIL+KRu4Lf1YT/Cvz898QjEpXyXrqsMvqLs69SRSPB+j7Vhjz7ZDbW7l9w1Dw14+Al9GQ38WklnYMlQqCA=="
+  "sig": "qIUczhFKu0ycuj8AIWcADQ99hhYjE1grEJVeOtfSW/3pTCLvOoXSd7E2yFitt1Nr5ZM2mEnGl/jt1LuVR6ayAg=="
 }
