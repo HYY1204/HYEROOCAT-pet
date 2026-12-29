@@ -1,18 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.29.1",
-  "build": 2026122901,
-  "pubDate": "2026-12-29T06:01:05.767Z",
-  "size": 49212519,
-  "sha256": "4346ca89c22737b3a399f17d16587eae68f91f05fb10771373852424a92fa5e9",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip",
+  "version": "2026.12.29.2",
+  "build": 2026122902,
+  "pubDate": "2026-12-29T11:52:47.822Z",
+  "size": 49212873,
+  "sha256": "397041598ab658e16c522cbde015cb870cb27cc3345a333bd0306b85fb751187",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.2/HYEROOCAT-update-2026122902.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.2/HYEROOCAT-update-2026122902.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.2/HYEROOCAT-update-2026122902.zip"
   ],
   "notes": [
-    "音乐播放时打开其他插件或插件管理面板，播放不再中断，切回音乐页恢复原来的播放进度",
-    "开启歌词浮窗时，有其他页面或弹窗占用头顶区域会先隐藏歌词，页面关闭后自动恢复显示"
+    "点击悬浮歌词可从后台停放的音乐页重新打开音乐播放器",
+    "打开右键菜单时不再隐藏倒数日胶囊"
   ],
-  "sig": "MaItCgi2JncIwhVYzeaq14kv6kFhs3Kp3LkAYH+FJYe2LELsEwqykq99mHhTx+knr1FZjrt7yLLBjvLyGvSKCA=="
+  "sig": "ljTxKURKY0ycVi+EZUT1sWRXxJ/EFNNOe6tH8MFZ9pFxaX5PMUd09XUWUl6AJjJUGI3JMa1+Hj/DgwLmzVNaBQ=="
 }
