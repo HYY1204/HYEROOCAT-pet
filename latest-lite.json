@@ -1,18 +1,18 @@
 {
   "channel": "lite",
-  "version": "2026.12.28.2",
-  "build": 2026122802,
-  "pubDate": "2026-12-27T20:49:10.906Z",
-  "size": 56146229,
-  "sha256": "6b1578053a7389d4b397586d70ed9b5917f1d0adfa2bc0a2481c98f4fc57f24a",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip",
+  "version": "2026.12.29.1",
+  "build": 2026122901,
+  "pubDate": "2026-12-29T06:01:05.767Z",
+  "size": 49212519,
+  "sha256": "4346ca89c22737b3a399f17d16587eae68f91f05fb10771373852424a92fa5e9",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.28.2/HYEROOCAT-update-2026122802.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.1/HYEROOCAT-update-2026122901.zip"
   ],
   "notes": [
-    "消息弹窗支持按指定时间自动关闭：按剩余时长显示进度条，悬停不暂停",
-    "课表上课提醒：提前设置多少分钟就显示多久，到上课时间自动收起，点击弹窗可打开课表"
+    "音乐播放时打开其他插件或插件管理面板，播放不再中断，切回音乐页恢复原来的播放进度",
+    "开启歌词浮窗时，有其他页面或弹窗占用头顶区域会先隐藏歌词，页面关闭后自动恢复显示"
   ],
-  "sig": "kw8nnHw6DAsJlijQT10Qo9cDW2DsOM866K+NEGls39Pfq6uJLFbp3FMIpyG/JXDKYYn0YtqVeFiuyjqnxF+bAQ=="
+  "sig": "MaItCgi2JncIwhVYzeaq14kv6kFhs3Kp3LkAYH+FJYe2LELsEwqykq99mHhTx+knr1FZjrt7yLLBjvLyGvSKCA=="
 }
