@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.29.3",
-  "build": 2026122903,
-  "pubDate": "2026-12-29T13:19:11.081Z",
+  "version": "2026.12.30.1",
+  "build": 2026123001,
+  "pubDate": "2026-12-29T17:10:20.933Z",
   "size": 49212873,
-  "sha256": "e4c35b52a6f8ee13484457bc469aa79f291f88bba66901adf3fec45021a14585",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.3/HYEROOCAT-update-2026122903.zip",
+  "sha256": "25d386785a60617bdf5a9b052eaf4c3b2d2afa1d2d2c4e7bec5e166a16776bff",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.1/HYEROOCAT-update-2026123001.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.3/HYEROOCAT-update-2026122903.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.29.3/HYEROOCAT-update-2026122903.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.1/HYEROOCAT-update-2026123001.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.1/HYEROOCAT-update-2026123001.zip"
   ],
   "notes": [
-    "修复安装包启动安装页面失败（补回安装包里缺失的 Electron 运行文件，解决退出码 -2147483645）"
+    "安装成功后自动删除安装程序本身（不再限桌面目录，下载文件夹等也会删），并兼容含中文的用户名路径"
   ],
-  "sig": "+50CPrDNJ+gStA2kXqtkO/d2kLTRYN7q65ktPFJdvlBiuSZuK5mevTTYxHZagLHa4afYyf2fwf/C0Tiho+ejAQ=="
+  "sig": "qHQe9UDE1jZxEiM/xD96x9SDbE1N7FbWLtFyWRxr1qIfIrtkZUtEZqeRR4KtpYBi3uLTc8OmMv/OV0KL7CWFCQ=="
 }
