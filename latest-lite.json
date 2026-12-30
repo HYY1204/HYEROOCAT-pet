@@ -1,22 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.30.4",
-  "build": 2026123004,
-  "pubDate": "2026-12-30T06:51:03.011Z",
+  "version": "2026.12.30.5",
+  "build": 2026123005,
+  "pubDate": "2026-12-30T11:14:55.799Z",
   "size": 49218690,
-  "sha256": "43ea93e3b1e19f22830750116eb16cc4958c35ed86e745f35d04b5f16d12bdaa",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.4/HYEROOCAT-update-2026123004.zip",
+  "sha256": "8f880ef2b9d757961d74e9983b495ab48f3aee8e37c9a3f46596e0aabaee22c3",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.4/HYEROOCAT-update-2026123004.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.4/HYEROOCAT-update-2026123004.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip"
   ],
   "notes": [
-    "安装成功后自动删除刚运行过的 Setup 安装包（桌面、下载文件夹、桌面子文件夹等任意位置），同目录旧版一并清理",
-    "安装/卸载改成分步校验后切换、失败回滚，卸载只清桌宠登记过的文件",
-    "安装完成页会确认桌宠确实启动，失败可点「重试启动」",
-    "更新下载与替换更稳（断点续传修复、替换失败自动回滚）",
-    "插件安装/更新互斥并支持失败回滚，停用/删除/更新自动关闭对应插件页",
-    "修复天气旧结果覆盖新结果、课表限时提醒被歌词挡住、剪贴板超长文本被截断、计时提示音停不掉等小问题"
+    "修复安装完成后要关掉安装窗口才删除 Setup 的问题：现在安装成功即自动删除本次安装包及同目录旧版（保留较新版本与无关文件）"
   ],
-  "sig": "XwOHlbmKFGGIAhbrWVruzCHHGQwk1siAAVgpdaiuiNl7r5HYk5z6oU8ehE3ByEmL6po7YDG4NETjY4pr7a6/AQ=="
+  "sig": "6EugZ6wkiINrjZrfIEf4dQh22ZA3UOya7Ru4NwhLcri7hQpdOQfMi03SzJIheqnBd0EfZfFej6Wj6SYE5k7vCA=="
 }
