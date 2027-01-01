@@ -1,17 +1,17 @@
 {
   "channel": "lite",
-  "version": "2026.12.30.5",
-  "build": 2026123005,
-  "pubDate": "2026-12-30T11:14:55.799Z",
-  "size": 49218690,
-  "sha256": "8f880ef2b9d757961d74e9983b495ab48f3aee8e37c9a3f46596e0aabaee22c3",
-  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip",
+  "version": "2027.01.01.1",
+  "build": 2027010101,
+  "pubDate": "2027-01-01T03:55:28.490Z",
+  "size": 49219056,
+  "sha256": "e2c7ee3891e2669ee46ea8ea8d028737da0fb36bdc75a8da3f9f7fcb073fa90f",
+  "url": "https://ghproxy.net/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2027.01.01.1/HYEROOCAT-update-2027010101.zip",
   "mirrors": [
-    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip",
-    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2026.12.30.5/HYEROOCAT-update-2026123005.zip"
+    "https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2027.01.01.1/HYEROOCAT-update-2027010101.zip",
+    "https://gh-proxy.com/https://github.com/HYY1204/HYEROOCAT-pet/releases/download/v2027.01.01.1/HYEROOCAT-update-2027010101.zip"
   ],
   "notes": [
-    "修复安装完成后要关掉安装窗口才删除 Setup 的问题：现在安装成功即自动删除本次安装包及同目录旧版（保留较新版本与无关文件）"
+    "修复「工作站」网站卡片右键改名时，用中文输入法打拼音输入框就会消失、改不了名的问题；现在可以正常输入中文名称并回车保存"
   ],
-  "sig": "6EugZ6wkiINrjZrfIEf4dQh22ZA3UOya7Ru4NwhLcri7hQpdOQfMi03SzJIheqnBd0EfZfFej6Wj6SYE5k7vCA=="
+  "sig": "DLCKA7NuRGGn1GRC+mobu4HMd+rbcPAricnECJXX4uQnedE46UJkRu63KRmfi4xDe/kER3uF2vRkUB5U8vg/Dg=="
 }
